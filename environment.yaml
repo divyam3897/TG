@@ -1,0 +1,40 @@
+name: tg`_env
+channels:
+  - pytorch
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pytorch::pytorch==2.3.1
+  - pytorch::torchvision==0.18.1
+  - pytorch::torchaudio
+  - pytorch::pytorch-cuda=11.8
+  - pip:
+    - datasets==2.19.2
+    - evaluate==0.4.2
+    - fairseq==0.12.2
+    - filelock==3.18.0
+    - gdown==5.2.0
+    - ipdb==0.13.13
+    - lightly==1.5.18
+    - matplotlib==3.10.3
+    - nltk==3.8.1
+    - numpy==2.2.6
+    - omegaconf==2.3.0
+    - overrides==7.7.0
+    - pandas==2.2.3
+    - peft==0.11.1
+    - Pillow==11.2.1
+    - pytdc==1.1.14
+    - python_dateutil==2.9.0.post0
+    - pytorch_lightning==1.7.6
+    - pytorch_tabular==1.1.1
+    - scikit_learn==1.2.2
+    - tdc==0.1
+    - torch==2.3.1 
+    - torchcontrib==0.0.2
+    - torchvision==0.18.1 
+    - tqdm==4.66.4
+    - transformers==4.27.0 
+    - umap_learn==0.5.6
+    - wilds==2.0.0

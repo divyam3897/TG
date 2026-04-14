@@ -1,0 +1,14 @@
+ckpts/
+wandb/
+__pycache__/
+data/
+
+*.out
+old_files/
+checkpoints/
+plots/
+results/
+stream_results/
+*.sbatch
+datasets/
+
